@@ -1,0 +1,24 @@
+[
+  {
+    "length" : 1163,
+    "offset" : 0,
+    "type" : "snapshot"
+  },
+  {
+    "offset" : 1163,
+    "payload" : {
+      "cell_height_px" : 16,
+      "cell_width_px" : 8,
+      "cols" : 80,
+      "owner" : null,
+      "rows" : 24,
+      "type" : "resize"
+    },
+    "type" : "message"
+  },
+  {
+    "length" : 25,
+    "offset" : 1281,
+    "type" : "vt"
+  }
+]

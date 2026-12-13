@@ -1,0 +1,70 @@
+[
+  {
+    "length" : 1422,
+    "offset" : 0,
+    "type" : "snapshot"
+  },
+  {
+    "offset" : 1422,
+    "payload" : {
+      "cell_height_px" : 16,
+      "cell_width_px" : 8,
+      "cols" : 80,
+      "owner" : null,
+      "rows" : 24,
+      "type" : "resize"
+    },
+    "type" : "message"
+  },
+  {
+    "offset" : 1539,
+    "payload" : {
+      "cell_height_px" : 16,
+      "cell_width_px" : 8,
+      "cols" : 100,
+      "owner" : null,
+      "rows" : 30,
+      "type" : "resize"
+    },
+    "type" : "message"
+  },
+  {
+    "length" : 10,
+    "offset" : 1657,
+    "type" : "vt"
+  },
+  {
+    "offset" : 1667,
+    "payload" : {
+      "cell_height_px" : 16,
+      "cell_width_px" : 8,
+      "cols" : 60,
+      "owner" : null,
+      "rows" : 20,
+      "type" : "resize"
+    },
+    "type" : "message"
+  },
+  {
+    "length" : 10,
+    "offset" : 1784,
+    "type" : "vt"
+  },
+  {
+    "offset" : 1794,
+    "payload" : {
+      "cell_height_px" : 16,
+      "cell_width_px" : 8,
+      "cols" : 80,
+      "owner" : null,
+      "rows" : 24,
+      "type" : "resize"
+    },
+    "type" : "message"
+  },
+  {
+    "length" : 10,
+    "offset" : 1911,
+    "type" : "vt"
+  }
+]

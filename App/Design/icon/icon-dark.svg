@@ -1,0 +1,16 @@
+<!-- Trike app icon, dark variant: transparent background (iOS supplies the dark backdrop). A triceratops head in profile (frill, two brow horns, nose horn, beak) whose eye is a
+     terminal prompt ">_". 1024x1024; content inside the central 80%. Layers: the frill and the far brow horn (#0A84FF),
+     cut away round the head by the "cut" mask; the head, near brow horn and nose horn (#F2F7FF), with the prompt cut out by
+     the "eye" mask. Export with export.sh. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs>
+<mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024"><rect width="1024" height="1024" fill="#fff"/>
+<g fill="#000" stroke="#000" stroke-width="62.0" stroke-linejoin="round"><path d="M 582 372 C 662 412 726 458 772 520 C 812 572 848 628 868 700 L 880 752 L 838 738 L 806 776 C 730 800 660 808 600 810 L 566 850 L 530 812 C 495 812 460 808 425 800 C 385 690 420 490 582 372 Z"/><path d="M 545 410 C 620 320 730 235 880 168 C 795 270 725 362 655 458 Z"/></g></mask>
+<mask id="eye" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024"><rect width="1024" height="1024" fill="#fff"/><g transform="translate(605.0 575.0) scale(1.12)" stroke="#000" stroke-width="30.4" stroke-linecap="round" stroke-linejoin="round" fill="none"><polyline points="-25,-35 25,0 -25,35"/><line x1="45" y1="45" x2="95" y2="45"/></g></mask>
+</defs>
+
+<g transform="translate(512 512) scale(0.9) translate(-445.0 -487.0)">
+<g fill="#0A84FF" mask="url(#cut)"><path d="M 572.1 274.3 A 300.0 300.0 0 1 0 526.8 791.9 Z"/><path d="M 400.0 520.0 L 570.9 275.9 L 508.2 166.2 L 394.8 222.0 Z" stroke="#0A84FF" stroke-width="56.0" stroke-linejoin="round"/><path d="M 400.0 520.0 L 394.8 222.0 L 279.5 170.2 L 220.7 282.0 Z" stroke="#0A84FF" stroke-width="56.0" stroke-linejoin="round"/><path d="M 400.0 520.0 L 220.7 282.0 L 96.9 307.8 L 115.0 432.9 Z" stroke="#0A84FF" stroke-width="56.0" stroke-linejoin="round"/><path d="M 400.0 520.0 L 115.0 432.9 L 30.1 526.5 L 118.2 617.0 Z" stroke="#0A84FF" stroke-width="56.0" stroke-linejoin="round"/><path d="M 400.0 520.0 L 118.2 617.0 L 104.5 742.7 L 229.1 764.1 Z" stroke="#0A84FF" stroke-width="56.0" stroke-linejoin="round"/><path d="M 545 410 C 620 320 730 235 880 168 C 795 270 725 362 655 458 Z" transform="translate(-62,-44)" stroke="#0A84FF" stroke-width="14.0" stroke-linejoin="round"/></g>
+<g fill="#F2F7FF" stroke="#F2F7FF" stroke-width="14.0" stroke-linejoin="round" mask="url(#eye)"><path d="M 582 372 C 662 412 726 458 772 520 C 812 572 848 628 868 700 L 880 752 L 838 738 L 806 776 C 730 800 660 808 600 810 L 566 850 L 530 812 C 495 812 460 808 425 800 C 385 690 420 490 582 372 Z"/><path d="M 545 410 C 620 320 730 235 880 168 C 795 270 725 362 655 458 Z"/><path d="M 752 520 C 784 478 806 440 820 398 C 846 462 856 522 846 600 Z"/></g>
+</g>
+</svg>

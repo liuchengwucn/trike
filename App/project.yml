@@ -1,0 +1,65 @@
+# XcodeGen spec for the Trike iOS app. Generate with `xcodegen generate` in this directory;
+# Trike.xcodeproj is generated and not committed.
+name: Trike
+options:
+  deploymentTarget:
+    iOS: "18.0"
+  createIntermediateGroups: true
+  # English keys in Trike/Localizable.xcstrings, translated into zh-Hans, zh-Hant, ja and ko.
+  # XcodeGen derives knownRegions from the catalogs' languages, so there is no list to keep here.
+  developmentLanguage: en
+configFiles:
+  Debug: Signing.xcconfig
+  Release: Signing.xcconfig
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    # The String Catalogs are kept by hand, every key marked "manual" (tools/check-strings.py).
+    # Compiler extraction stays on: with it off, Xcode's editor syncs the catalog from its own
+    # guesses and adds untyped keys (`%@ tabs` for `%lld tabs`). The compiler's keys match the
+    # catalog exactly, and "manual" keys are never marked stale.
+    SWIFT_EMIT_LOC_STRINGS: YES
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+packages:
+  TrikeKit:
+    path: ../TrikeKit
+  # Built-in Tailscale. Needs Tailnet/Tailnet.xcframework: run `bash Tailnet/build.sh` once first.
+  Tailnet:
+    path: ../Tailnet
+  libghostty-spm:
+    url: https://github.com/Lakr233/libghostty-spm
+    exactVersion: 2.2.2026120701
+targets:
+  Trike:
+    type: application
+    platform: iOS
+    sources:
+      - Trike
+    dependencies:
+      - package: TrikeKit
+        product: TrikeProtocol
+      - package: TrikeKit
+        product: TrikeClient
+      - package: TrikeKit
+        product: TrikeSession
+      - package: Tailnet
+        product: TailnetKit
+      - package: libghostty-spm
+        product: GhosttyTerminal
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.liuchengwu.trike
+        PRODUCT_NAME: Trike
+        # Trike/Assets.xcassets (in `sources` with the rest of Trike/); drawn from Design/icon/*.svg.
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        TARGETED_DEVICE_FAMILY: "1,2"
+        CODE_SIGN_STYLE: Automatic
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Trike
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_FILE: Trike/Info.plist
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+    scheme: {}

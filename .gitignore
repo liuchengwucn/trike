@@ -1,0 +1,16 @@
+.build/
+.swiftpm/
+xcuserdata/
+DerivedData/
+__pycache__/
+.DS_Store
+App/*.xcodeproj
+App/Signing.local.xcconfig
+
+# Local package; Xcode and SwiftPM keep rewriting it with different graphs
+TrikeKit/Package.resolved
+
+# Tailnet: gomobile output (build with Tailnet/build.sh) and SwiftPM build dir
+Tailnet/Tailnet.xcframework/
+Tailnet/.build/
+Tailnet/Package.resolved

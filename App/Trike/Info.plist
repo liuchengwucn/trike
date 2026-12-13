@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Merged with the generated Info.plist (GENERATE_INFOPLIST_FILE). One window only on iPad: the
+	     app has one terminal session at a time (no INFOPLIST_KEY_ build setting exists for this). -->
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<false/>
+	</dict>
+	<!-- Attachments. Translated in InfoPlist.xcstrings. -->
+	<key>NSCameraUsageDescription</key>
+	<string>Take a photo to send to the terminal on your Mac.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Choose photos and videos to send to the terminal on your Mac.</string>
+	<!-- Hold to talk: recognized on the device only. Translated in InfoPlist.xcstrings. -->
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Hold the mic button to dictate. What you say is recognized on this device and never leaves it.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Turn what you say into text on this device, for you to check in the compose box before sending.</string>
+	<!-- A Rex server added by its LAN address. Translated in InfoPlist.xcstrings. -->
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Trike connects to Rex servers on your local network when you add one by its local address.</string>
+	<!-- The terminal's fonts (Licenses/LICENSES.md), registered for the app so Ghostty's
+	     font discovery and the appearance previews find them by family name. -->
+	<key>UIAppFonts</key>
+	<array>
+		<string>JetBrainsMono-Regular.ttf</string>
+		<string>JetBrainsMono-Bold.ttf</string>
+		<string>SymbolsNerdFontMono-Regular.ttf</string>
+	</array>
+	<!-- The String Catalog's languages. English (the keys) builds no .lproj, so without this an
+	     English-first phone that also lists Chinese would get the zh-Hans strings. -->
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>en</string>
+		<string>zh-Hans</string>
+		<string>zh-Hant</string>
+		<string>ja</string>
+		<string>ko</string>
+	</array>
+</dict>
+</plist>

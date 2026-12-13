@@ -1,0 +1,16 @@
+{
+  "api_revision" : 31,
+  "frames" : [
+    1540,
+    8,
+    6,
+    67
+  ],
+  "nonce" : "11479982197503102638",
+  "note" : "typed: exit 3",
+  "recorded_at" : "2026-12-11T12:16:53Z",
+  "resume_offsets" : [
+
+  ],
+  "rex_version" : "rex 1.0.1"
+}

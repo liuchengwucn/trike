@@ -1,0 +1,5 @@
+// Device signing. Automatic signing needs your team ID, which is not committed:
+// create App/Signing.local.xcconfig (gitignored) containing one line,
+//   DEVELOPMENT_TEAM = ABCDE12345
+// Simulator builds work without it.
+#include? "Signing.local.xcconfig"

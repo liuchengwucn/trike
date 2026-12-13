@@ -1,0 +1,16 @@
+{
+  "api_revision" : 31,
+  "frames" : [
+    1281,
+    12,
+    7,
+    6
+  ],
+  "nonce" : "16198239950370041481",
+  "note" : "bare sh prompt in /tmp after terminal.reset, then: echo hello",
+  "recorded_at" : "2026-12-11T11:19:59Z",
+  "resume_offsets" : [
+
+  ],
+  "rex_version" : "rex 1.0.1"
+}

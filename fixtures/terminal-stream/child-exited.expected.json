@@ -1,0 +1,32 @@
+[
+  {
+    "length" : 1422,
+    "offset" : 0,
+    "type" : "snapshot"
+  },
+  {
+    "offset" : 1422,
+    "payload" : {
+      "cell_height_px" : 16,
+      "cell_width_px" : 8,
+      "cols" : 80,
+      "owner" : null,
+      "rows" : 24,
+      "type" : "resize"
+    },
+    "type" : "message"
+  },
+  {
+    "length" : 14,
+    "offset" : 1540,
+    "type" : "vt"
+  },
+  {
+    "offset" : 1554,
+    "payload" : {
+      "exit_code" : 0,
+      "type" : "child_exited"
+    },
+    "type" : "message"
+  }
+]

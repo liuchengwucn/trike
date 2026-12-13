@@ -1,0 +1,40 @@
+# TrikeKit (protocol and session logic), the Tailnet Go module, and the String Catalogs.
+# The app itself is not built here: it needs Tailnet.xcframework (Go + gomobile, Tailnet/build.sh).
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+
+      # TrikeKit is developed with Xcode 26; use the newest Xcode on the runner image.
+      - name: Select Xcode
+        run: |
+          xcode=$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)
+          sudo xcode-select -s "$xcode"
+          xcodebuild -version
+          swift --version
+
+      - name: TrikeKit tests
+        working-directory: TrikeKit
+        run: swift test
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: Tailnet/go/go.mod
+          cache-dependency-path: Tailnet/go/go.sum
+
+      - name: Tailnet Go tests
+        working-directory: Tailnet/go
+        run: go test ./...
+
+      - name: String Catalogs (every key in every language)
+        run: python3 tools/check-strings.py
